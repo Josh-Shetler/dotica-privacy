@@ -12,18 +12,18 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> March 31, 2026</p>
-  <p><strong>Last updated:</strong> December 8, 2026</p>
-  <p>Dotica ("the App") is a pixel art and dithering tool from Lowbit Labs. Lowbit Labs is the sole proprietorship of Josh Shetler. No account is required to use the App. This policy explains what information is handled when you use the App, when you contact us, and when you order a physical product printed with your artwork. It also includes the <a href="#terms-of-sale">Terms of Sale</a> for those products and the license for the App.</p>
+  <p><strong>Effective date:</strong> December 11, 2026</p>
+  <p><strong>Last updated:</strong> December 11, 2026</p>
+  <p>Dotica ("the App") is a pixel art and dithering tool from Lowbit Labs. Lowbit Labs is the sole proprietorship of Josh Shetler. No account is required to use the App. This policy explains what information is handled when you use the App, when you contact us, and when you use the optional Print It feature to preview or order a physical product printed with your artwork. It also includes the <a href="#terms-of-sale">Terms of Sale</a> for those products and the license for the App.</p>
 
   <h2>Information the App handles</h2>
-  <p>Editing in Dotica happens on your device. The App does not require you to create an account, and it does not upload the images you are dithering to a Dotica server.</p>
-  <p>Some information does leave your device in the situations described below: in-app purchases, advertising, an optional search of stock media, and a merchandise order you choose to place. Support emails you send us include whatever you write and your email address.</p>
+  <p>Editing photos and videos into pixel art in Dotica happens on your device. The App does not require you to create an account to edit. Photos and videos are not uploaded to our servers, or to Google Firebase, during that editing.</p>
+  <p>Some information does leave your device in the situations described below: in-app purchases, advertising, an optional search of stock media, and the optional Print It feature, when you generate a product preview or place an order. Support emails you send us include whatever you write and your email address.</p>
 
   <h2>Images</h2>
-  <p>Images and video you load, create, or edit in the App remain on your device unless you choose to save them, share them, or order a printed product. Saving uses your device's photo library. Sharing uses the share sheet and the app you pick. We do not take those files for ourselves.</p>
+  <p>Photos, videos, and the pixel art you create from them stay on your device while you edit. They are not uploaded to our servers during normal editing. Saving uses your device's photo library. Sharing uses the share sheet and the app you pick. We do not take those files for ourselves when you save or share.</p>
   <p>If you browse stock photos or video inside the App, your search text is sent to Pexels so it can return results, and the file you pick is downloaded to your device. That stock media is Pexels content, not an upload of your artwork.</p>
-  <p>The artwork you choose for a physical product is handled as described under Merchandise and physical products.</p>
+  <p>If you choose Print It, the App exports a pixel-art PNG of the artwork you select and uploads that PNG, as described under Merchandise and physical products. The photo or video you edited is not part of that upload.</p>
 
   <h2>In-app purchases</h2>
   <p>Paid features, including subscriptions and one-time purchases, are billed by Google Play on Android and by the App Store on iOS. RevenueCat provides the purchase status the App uses to unlock those features. Those stores process the payment. Dotica does not receive or store your full card number, bank account number, or store account password.</p>
@@ -35,35 +35,37 @@
   <p>The App does not include a separate analytics product, and it does not ask for your precise location.</p>
 
   <h2>Merchandise and physical products</h2>
-  <p>Dotica may offer physical products printed with pixel art you choose, such as t-shirts, mugs, and other print-on-demand items. Those items are made and shipped by third-party printing, dropshipping, and carrier partners. No particular print provider is named here, because the partner can change and the App does not embed a single provider.</p>
-  <p>To fulfill an order, the following is collected:</p>
+  <p>Dotica offers an optional feature called <strong>Print It</strong>. Print It lets you preview and order physical products printed with pixel art you choose, such as t-shirts, mugs, and other print-on-demand items. Printify makes and ships those items. Print It is separate from editing. Editing a photo or video does not upload that photo or video. An upload happens only when you choose Print It.</p>
+  <p><strong>Firebase server upload and storage.</strong> When you use Print It, the App exports a pixel-art PNG of the artwork you select. That PNG is uploaded to and stored on Google Firebase servers for processing. The file is stored in Cloud Storage for Firebase. Processing runs in Firebase Cloud Functions. The photo or video you edited stays on your device. Only the exported pixel-art PNG is uploaded.</p>
+  <p><strong>Processing and third-party services.</strong> On those Firebase servers, the uploaded PNG is processed for image validation, automated content-safety moderation with Google Cloud Vision SafeSearch, and generating product mockups. If you place an order, the artwork is transmitted from Firebase to Printify, our third-party print-on-demand fulfillment partner, so Printify can print and ship the item.</p>
+  <p><strong>Guest checkout and order data.</strong> Checkout uses a temporary guest or anonymous Firebase session, or an optional user account if you choose to sign in. Payment is processed by Stripe. We do not receive or store your full payment card number. Stripe's terms and privacy policy cover the card data Stripe collects directly from you.</p>
+  <p>Shipping details and the order record are stored in Firebase Firestore. They are shared with Printify solely to quote shipping, fulfill the order, and provide tracking updates. That information is:</p>
   <ul>
     <li>your name</li>
-    <li>your shipping address</li>
     <li>your email address</li>
-    <li>your phone number, if the carrier or partner requires one for delivery</li>
+    <li>your shipping address</li>
+    <li>your phone number, if the carrier or Printify requires one for delivery</li>
     <li>order details, such as the product, options (for example size or color), quantity, and price</li>
-    <li>the artwork image you choose to print</li>
+    <li>the exported pixel-art PNG you choose to print</li>
   </ul>
-  <p>Payment for a physical product is processed by a third-party payment processor. Dotica does not receive or store your full card number. The processor's terms and privacy policy cover the card data it collects directly from you.</p>
-  <p>Order data and the artwork are shared with the fulfillment, printing, and shipping partners only so they can make, pack, deliver, and if needed replace that order, and so we can answer a question about it. We do not give those partners your artwork to use for their own marketing. Partners are not authorized to sell your personal information.</p>
-  <p>We and our partners keep order records, including the artwork tied to an order, for as long as needed to complete the order and to meet tax, accounting, fraud-prevention, and other legal duties. When that period ends, the information is deleted or de-identified. There is no separate Dotica account profile built from merchandise orders.</p>
-  <p>You are responsible for the image you submit. You must have the rights needed to print it on a product for the order you place. Do not submit artwork that infringes someone else's copyright, trademark, privacy, or other rights, or that is unlawful. We may refuse or cancel an order that appears to violate that rule. The license you give us for printing is described under Your artwork.</p>
-  <p>To ask us to delete merchandise personal information or the artwork from an order, email <a href="mailto:lowbit.support@gmail.com">lowbit.support@gmail.com</a> with the email used on the order and any order reference you have. We will delete the order information and artwork we still hold, and we will direct the fulfillment partner to delete the artwork, except for records we are required to keep for tax, accounting, fraud-prevention, or other legal reasons. We will tell you if we retain a record for one of those reasons. Deletion does not cancel a charge for an item that was already produced or shipped; refunds for those orders follow the Terms of Sale.</p>
+  <p>We do not give Printify your artwork to use for its own marketing. Printify is not authorized to sell your personal information.</p>
+  <p><strong>Retention and deletion.</strong> Unsold preview images stored on Firebase are temporary and are periodically purged and cleaned up automatically. Artwork and order records tied to a completed purchase are retained as needed for fulfillment, reprints, customer support, and legal and tax obligations. When that retention is no longer needed, the information is deleted or de-identified.</p>
+  <p>You are responsible for the image you submit. You must have the rights needed to print it on a product for the order you place. Do not submit artwork that infringes someone else's copyright, trademark, privacy, or other rights, or that is unlawful. We may refuse or cancel an order that appears to violate that rule, including when automated content-safety moderation flags the image. The license you give us for printing is described under Your artwork.</p>
+  <p>To ask us to delete merchandise personal information or the artwork from an order, email <a href="mailto:lowbit.support@gmail.com">lowbit.support@gmail.com</a> with the email used on the order and any order reference you have. We will delete the order information and artwork we still hold, including a preview image that has not yet been purged, and we will direct Printify to delete the artwork, except for records we are required to keep for fulfillment, reprints, customer support, tax, accounting, fraud-prevention, or other legal reasons. We will tell you if we retain a record for one of those reasons. Deletion does not cancel a charge for an item that was already produced or shipped; refunds for those orders follow the Terms of Sale.</p>
 
   <h2 id="terms-of-sale">Terms of Sale</h2>
-  <p>These terms apply to physical products ordered from Dotica or Lowbit Labs. Josh Shetler, doing business as Lowbit Labs, is the seller. The printer and the carrier perform production and delivery. Placing an order means you agree to this section and to the artwork rules above.</p>
+  <p>These terms apply to physical products ordered from Dotica or Lowbit Labs through Print It. Josh Shetler, doing business as Lowbit Labs, is the seller. Printify and the carrier perform production and delivery. Placing an order means you agree to this section and to the artwork rules above.</p>
   <p><strong>Prices and taxes.</strong> The price, shipping charge, and any tax are shown before you pay. Taxes depend on the destination and on the rules that apply there. You authorize the total shown at checkout. A price error that is obvious may be corrected by cancelling the order and refunding what you paid.</p>
-  <p><strong>Made to order.</strong> Print-on-demand items are produced after you order them. They are not pulled from a finished-goods shelf. Production starts once the order is accepted and sent to the printing partner.</p>
+  <p><strong>Made to order.</strong> Print-on-demand items are produced after you order them. They are not pulled from a finished-goods shelf. Production starts once the order is accepted and sent to Printify.</p>
   <p><strong>Shipping times.</strong> Any production or delivery time we show is an estimate, not a guaranteed delivery date. Carrier delays, customs, and address problems can add time. A shipping estimate that is missed, by itself, is not a defect in the product.</p>
   <p><strong>Damaged or misprinted items.</strong> If an item arrives damaged, defective, or not printed with the artwork you submitted, email <a href="mailto:lowbit.support@gmail.com">lowbit.support@gmail.com</a> within a reasonable time after delivery and include your order reference and photos of the item. We will, at our option and as the law allows, replace the item or refund the price you paid for it and its shipping. A change of mind is not a defect. Because these items are made for you, we do not accept returns of products that were printed as submitted, except where the law requires a return. This section does not limit rights that a consumer protection law says cannot be waived.</p>
-  <p><strong>Cancellation before production.</strong> Email us to cancel before production starts. If production has not started, we will cancel the order and refund what you paid for it. After the printing partner has started production, or after the item has shipped, we may not be able to cancel. If we cancel an order that has not shipped, we will refund the amount you paid for that order.</p>
+  <p><strong>Cancellation before production.</strong> Email us to cancel before production starts. If production has not started, we will cancel the order and refund what you paid for it. After Printify has started production, or after the item has shipped, we may not be able to cancel. If we cancel an order that has not shipped, we will refund the amount you paid for that order.</p>
   <p><strong>International shipping and customs.</strong> We may ship to addresses the checkout page accepts. If an order crosses a border, you are responsible for customs duties, import taxes, brokerage fees, and similar charges, unless checkout says those charges are included. Those charges are set by the destination country, not by us. Customs can delay or refuse a package. A refused package is handled under the damaged-item and cancellation rules above only when the product itself is damaged or misprinted, or when we cancelled it.</p>
   <p><strong>Product images.</strong> Photographs and mockups of products are representations. Color, crop, scale, sharpness, and texture on the finished item can differ because of the material, the print process, your screen, and the artwork. A difference of that kind is not a misprint if the artwork you submitted was printed on the product you ordered.</p>
-  <p><strong>Content we may refuse.</strong> We may refuse, cancel, or withhold an order that includes content that is unlawful or that infringes someone else's rights, including copyright, trademark, or the right of publicity. We may also refuse content that the printing partner will not produce. If we refuse or cancel before the item ships, we will refund the amount you paid for that order.</p>
+  <p><strong>Content we may refuse.</strong> We may refuse, cancel, or withhold an order that includes content that is unlawful or that infringes someone else's rights, including copyright, trademark, or the right of publicity. We may also refuse content that Printify will not produce, or that fails image validation or automated content-safety moderation. If we refuse or cancel before the item ships, we will refund the amount you paid for that order.</p>
 
   <h2>Your artwork</h2>
-  <p>You keep all rights you have in artwork you create or import. Ordering a printed product gives Josh Shetler, doing business as Lowbit Labs, a limited, non-exclusive license to use, reproduce, and share that artwork only as needed to process, print, fulfill, deliver, and support that order, including with the payment, printing, and shipping partners for the order. The license ends when it is no longer needed for those purposes, except for copies kept with the order, tax, and legal records described above. It does not give us ownership of your artwork, and it does not let us sell your design as our own.</p>
+  <p>You keep all rights you have in artwork you create or import. Using Print It, including to generate a preview or to place an order, gives Josh Shetler, doing business as Lowbit Labs, a limited, non-exclusive license to use, reproduce, and share that exported pixel-art PNG only as needed to upload it to Firebase, validate it, run content-safety moderation, generate product mockups, and, if you place an order, process, print, fulfill, deliver, and support that order, including with Stripe and Printify. The license ends when it is no longer needed for those purposes, except for copies kept with the completed-order, tax, and legal records described above, and except for unsold preview images until they are purged. It does not give us ownership of your artwork, and it does not let us sell your design as our own.</p>
 
   <h2>The App license</h2>
   <p>Copyright © 2026 Josh Shetler / Lowbit Labs. All rights reserved.</p>
@@ -74,7 +76,7 @@
   <p>Dotica and Lowbit Labs are trademarks of Josh Shetler. You may not use those names or logos in a way that suggests we endorse you or your goods. You may name the App when you describe artwork you made with it. Other names that appear in the App, including names of stores, ad services, and stock-media services, are trademarks of their respective owners.</p>
 
   <h2>Third-party services</h2>
-  <p>The App and merchandise orders rely on services run by other companies. Their own terms and privacy policies govern their handling of information they receive. The services in use are:</p>
+  <p>The App and Print It orders rely on services run by other companies. Their own terms and privacy policies govern their handling of information they receive. The services in use are:</p>
   <ul>
     <li>Google Play and the Apple App Store, for distribution and for in-app purchase billing</li>
     <li>RevenueCat, for purchase status and restoring purchases</li>
@@ -82,9 +84,12 @@
     <li>Google's User Messaging Platform, for the advertising consent choice where that choice is required. The Google Mobile Ads software is present for that consent flow</li>
     <li>Apple's App Tracking Transparency prompt on iOS</li>
     <li>Pexels, when you search or download stock photos or video inside the App</li>
-    <li>For a physical order: the third-party payment processor that takes payment, and the third-party printing, dropshipping, and shipping partners that make and deliver the item</li>
+    <li>Google Firebase, when you use Print It: Cloud Storage for Firebase stores the exported pixel-art PNG, Firebase Cloud Functions process it, Firebase Firestore stores shipping details and order records, and Firebase provides the temporary guest or anonymous session or the optional user account</li>
+    <li>Google Cloud Vision SafeSearch, for automated content-safety moderation of Print It images on Firebase</li>
+    <li>Stripe, for payment processing of a Print It order. We do not store your full payment card number</li>
+    <li>Printify, our print-on-demand fulfillment partner, to quote shipping, print and ship the item, and provide tracking updates</li>
   </ul>
-  <p>We do not control those companies. A link or a checkout page they host is not a Dotica server.</p>
+  <p>We do not control those companies. Print It image files and order records are stored and processed on Google Firebase, as described under Merchandise and physical products.</p>
 
   <h2>Children's privacy</h2>
   <p>The App is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you are a parent or guardian and you believe a child under 13 has given us personal information, email <a href="mailto:lowbit.support@gmail.com">lowbit.support@gmail.com</a> and we will delete it. Features that collect order information, including a shipping address, are meant for adults who can enter a contract to buy a product.</p>
